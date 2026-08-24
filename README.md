@@ -91,3 +91,9 @@ Review the static previews and screenshots directly within this repository if yo
 1. **Clone the Repository:**
    ```bash
    git clone https://github.com/kritikasharma29555-maker/Superstore_dashboard.git
+
+## 📁 Data Source
+
+* **Source:** Public Supermarket / Superstore Sales Dataset (via Kaggle)
+* **Dataset File:** Included in repository (`1.30 MB`)
+* **Data Scope:** Contains transactional records detailing order IDs, order dates, customer names, product sub-categories, sales revenue, discounts, profit margins, and shipping logistics.
